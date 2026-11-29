@@ -3,6 +3,57 @@
 Record EVERY use of an AI assistant for this assignment (chatbots, coding assistants, IDE
 completion). Undeclared use is academic misconduct; declared use is assessed in the viva.
 
-|  Date  |              Member | Tool |                 What I asked (short)               |         What I used from the answer       |        Files affected        |
-|--------|---------------------|------|----------------------------------------------------|-------------------------------------------|------------------------------|
-|18/11/26| Ethan Kang Kian MIng|Gemini|   Asked to explain the brief, formatting and math  |Changed the format and used the arithmetics|G03-Part-A-Design-Final-Report|
+
+  --------------------------------------------------------------------------------------------------------
+  Date        Member      Tool        What I asked       What I used from Files affected
+                                      (short)            the answer       
+  ----------- ----------- ----------- ------------------ ---------------- --------------------------------
+  18/11/26    Ethan Kang  Gemini      Asked to explain   Changed the      G03-Part-A-Design-Final-Report
+              Kian MIng               the brief,         format and used  
+                                      formatting and     the arithmetics  
+                                      math                                
+
+  26/11/26    Abishek  ChatGPT        Asked for help     Used explanations      Campus Room Booking Figma
+              Suresh                  understanding the   and prototype
+                                      A6 Figma prototype visual-design    
+                                      requirements and   suggestions to   
+                                      improving the      refine the       
+                                      screen layouts     campus room      
+                                                         booking          
+                                                         prototype        
+
+  27/11/26    Abishek ChatGPT         Asked for help     Used layout,     Campus Room Booking Figma
+              Suresh                  improving          gradient and     prototype
+                                      prototype screens, presentation     
+                                      scrolling and      guidance when    
+                                      visual styling     editing the      
+                                                         prototype        
+
+  28/11/26    Abishek ChatGPT         Asked for          Used             Room.java, Booking.java,
+              Suresh                  explanations of A6 explanations and RoomBookingService.java,
+                                      TODOs, Java        code examples to MyScenarioModule.java
+                                      records, JSON data create and       
+                                      and the            connect the room 
+                                      room-booking       and booking      
+                                      service            records and      
+                                                         service
+
+
+
+  29/11/26    Abishek ChatGPT          Asked how to       Used setup and   Ollama configuration properties
+              Suresh                  configure and run  configuration    
+                                      Ollama for the     guidance         
+                                      assignment                          
+
+
+
+  30/11/26    Abishek ChatGPT         Asked for help     Used debugging   MyScenarioModule.java,
+              Suresh                  fixing duplicate   guidance to      RoomBookingService.java
+                                      declarations,      correct          
+                                      imports and Room   declarations and 
+                                      class mismatches   imports          
+
+ 
+  --------------------------------------------------------------------------------------------------------
+
+
