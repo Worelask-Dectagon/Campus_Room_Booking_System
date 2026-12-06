@@ -1,3 +1,5 @@
+
+
 # AI usage log
 
 Record EVERY use of an AI assistant for this assignment (chatbots, coding assistants, IDE
@@ -54,7 +56,25 @@ completion). Undeclared use is academic misconduct; declared use is assessed in 
                                       class mismatches   imports          
 
  
+  05/12/26  Abishek ChatGPT           Guidance on        Used AI guidance   MyServiceTest.java
+            Suresh                    implementing       and suggested 
+                                      JUnit tests for    test code to 
+                                      R1–R4 according    implement unit  
+                                      to A6              tests for house  
+                                      requirements.      rules,boundary
+                                                         cases,fixed-clock
+                                                         configurations
+                                                         and temporary JSON  
+                                                         data.Executed and
+                                                         verified the tests
+                                                         using Maven in
+                                                         IntelliJ IDEA,
+                                                         achieving BUILD
+                                                         SUCCESS with 44
+                                                         tests passed.
   --------------------------------------------------------------------------------------------------------
 
 
   05/12/26    Edric Sebastian Agustandra   Codex       Asked for help     Used guidance to add    RoomPrivacyGuardrail.java, RoomsModule.java
+
+
