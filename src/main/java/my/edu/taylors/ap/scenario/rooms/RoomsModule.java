@@ -1,5 +1,3 @@
-// AI-ASSISTED: Codex, 2026-12-05
-
 package my.edu.taylors.ap.scenario.rooms;
 
 import dev.langchain4j.guardrail.InputGuardrail;
@@ -58,13 +56,7 @@ public class RoomsModule implements ScenarioModule {
     @Override public Scenario scenario() { return Scenario.ROOMS; }
     @Override public List<Object> tools() { return List.of(tools); }
     @Override public List<InputGuardrail> inputGuardrails() { return List.of(new ScopeInputGuardrail(trace)); }
-    @Override
-    public List<OutputGuardrail> outputGuardrails() {
-        return List.of(
-                new PhantomBookingGuardrail(bookings, trace),
-                new RoomPrivacyGuardrail(bookings, trace)
-        );
-    }
+    @Override public List<OutputGuardrail> outputGuardrails() { return List.of(new PhantomBookingGuardrail(bookings, trace)); }
     @Override public String structuredActionLabel() { return "Check booking"; }
     @Override public String defaultUserId() { return "S2026001"; }
     @Override public List<Path> dataFiles() { return List.of(bookings.file(), dataDir.resolve("rooms.json")); }
@@ -88,5 +80,3 @@ public class RoomsModule implements ScenarioModule {
         }
     }
 }
-
-

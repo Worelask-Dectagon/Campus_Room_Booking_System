@@ -10,7 +10,13 @@ import my.edu.taylors.ap.guardrail.ScopeInputGuardrail;
 import my.edu.taylors.ap.scenario.common.RuleViolationException;
 import my.edu.taylors.ap.scenario.common.ScenarioModule;
 import my.edu.taylors.ap.scenario.common.StructuredResult;
+import my.edu.taylors.ap.scenario.rooms.Booking;
 import my.edu.taylors.ap.trace.TraceLogger;
+import my.edu.taylors.ap.data.DataAccessException;
+import my.edu.taylors.ap.data.JsonStore;
+import my.edu.taylors.ap.scenario.rooms.Room;
+import my.edu.taylors.ap.scenario.rooms.Booking;
+import my.edu.taylors.ap.data.JsonStore; //import allows application to use json storage function
 
 import java.nio.file.Path;
 import java.time.Clock;
@@ -25,11 +31,14 @@ public class MyScenarioModule implements ScenarioModule {
 
     private final GroupProfile profile;
     private final Path dataDir;
+    private final ExampleTools exampleTools;
     private final Path runtimeDir;
     private final ChatModel model;
+
     private final TraceLogger trace;
     private final Clock clock;
-    private final ExampleTools exampleTools;
+    // Stores your room booking tools
+    private final RoomBookingTools roomBookingTools;
 
     public MyScenarioModule(GroupProfile profile, Path dataDir, Path runtimeDir, ChatModel model,
                             TraceLogger trace, Clock clock) throws DataAccessException {
@@ -40,8 +49,34 @@ public class MyScenarioModule implements ScenarioModule {
         this.trace = trace;
         this.clock = clock;
         this.exampleTools = new ExampleTools(profile, clock, dataDir);
-        // TODO [A6] load your data files with JsonStore (use JsonStore.seeded(...) for files the tools CHANGE,
+        // TODO [A6] - {Completed} load your data files with JsonStore (use JsonStore.seeded(...) for files the tools CHANGE,
         //           so the seed data in scenarios/ is never modified) and create your service + tools.
+        // load original room data
+        // Load original room data
+        JsonStore<Room> rooms = JsonStore.of(
+                dataDir.resolve("rooms.json"),
+                Room.class
+        );
+
+// Load booking data into a separate runtime file
+        JsonStore<Booking> bookings = JsonStore.seeded(
+                dataDir.resolve("bookings.json"),
+                runtimeDir.resolve("bookings.json"),
+                Booking.class
+        );
+
+// Create the room booking service
+        RoomBookingService service =
+                new RoomBookingService(rooms, bookings, clock);
+
+// Connect the booking service to the AI tools
+        this.roomBookingTools = new RoomBookingTools(service);
+
+
+
+
+
+
         // TODO [B3] create your structured-output extractor:
         //           AiServices.builder(YourExtractor.class).chatModel(model).build();
     }
@@ -55,7 +90,11 @@ public class MyScenarioModule implements ScenarioModule {
     public List<Object> tools() {
         List<Object> tools = new ArrayList<>();
         tools.add(exampleTools);
-        // TODO [A6] add your own tools object(s) here, e.g. tools.add(myTools);
+        // TODO [A6] {Completed}add your own tools object(s) here
+        tools.add(roomBookingTools);
+
+
+
         return tools;
     }
 
@@ -78,7 +117,8 @@ public class MyScenarioModule implements ScenarioModule {
 
     @Override
     public String defaultUserId() {
-        return "customer1";            // TODO [A6] an ID that exists in your sample data, if your scenario has users
+        // Use a student ID that exists in the sample bookings
+        return "S2026044";
     }
 
     @Override

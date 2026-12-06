@@ -12,6 +12,8 @@ import java.util.List;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
+import my.edu.taylors.ap.scenario.rooms.Room;
+import my.edu.taylors.ap.scenario.rooms.Booking;
 
 class JsonStoreTest {
 
@@ -48,9 +50,30 @@ class JsonStoreTest {
         assertEquals(1, JsonStore.of(seed, MenuItem.class).findAll().size());
     }
 
-    // TODO [A6] add a test that YOUR scenario's data files parse into YOUR record classes.
+    // TODO [A6] {Completed} add a test that YOUR scenario's data files parse into YOUR record classes.
     @Test
     void scenarioSeedDataParses() throws Exception {
         assertEquals(18, JsonStore.of(Path.of("scenarios/s1-kopitiam/data/menu.json"), my.edu.taylors.ap.scenario.kopitiam.MenuItem.class).findAll().size());
+    }
+
+    // A6: Check that Campus Room Booking JSON files parse correctly
+    @Test
+    void roomBookingScenarioDataParses() throws Exception {
+
+        // Load room data into Room records
+        JsonStore<Room> rooms = JsonStore.of(
+                Path.of("scenarios/s3-rooms/data/rooms.json"),
+                Room.class
+        );
+
+        // Load booking data into Booking records
+        JsonStore<Booking> bookings = JsonStore.of(
+                Path.of("scenarios/s3-rooms/data/bookings.json"),
+                Booking.class
+        );
+
+        // Confirm both files contain the expected records
+        assertEquals(10, rooms.findAll().size());
+        assertEquals(5, bookings.findAll().size());
     }
 }

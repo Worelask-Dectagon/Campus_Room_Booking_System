@@ -5,6 +5,7 @@ my\edu\taylors\ap\scenario\kopitiam\AllergenHonestyGuardrail.class
 my\edu\taylors\ap\scenario\makerspace\LoanRequest.class
 my\edu\taylors\ap\scenario\kopitiam\OrderRequest.class
 my\edu\taylors\ap\scenario\textbooks\TextbookRules.class
+my\edu\taylors\ap\scenario\mine\RoomBookingTools.class
 my\edu\taylors\ap\config\GroupSeeder$1.class
 my\edu\taylors\ap\scenario\makerspace\MakerspaceExceptions$NotYourLoanException.class
 my\edu\taylors\ap\trace\TraceVerifier.class
@@ -22,6 +23,7 @@ my\edu\taylors\ap\ui\ConversationModel$Role.class
 my\edu\taylors\ap\scenario\kopitiam\KopitiamExceptions.class
 my\edu\taylors\ap\config\GroupSeeder.class
 my\edu\taylors\ap\scenario\kopitiam\KopitiamRules.class
+my\edu\taylors\ap\scenario\mine\RoomBookingRules.class
 my\edu\taylors\ap\scenario\makerspace\MakerspaceExceptions$LoanLimitExceededException.class
 my\edu\taylors\ap\AgentRuntime.class
 my\edu\taylors\ap\scenario\common\Money.class
@@ -73,6 +75,7 @@ my\edu\taylors\ap\scenario\kopitiam\Quote.class
 my\edu\taylors\ap\scenario\mine\package-info.class
 my\edu\taylors\ap\scenario\textbooks\TextbooksModule.class
 my\edu\taylors\ap\scenario\kopitiam\KopitiamTools$PlacedOrder.class
+my\edu\taylors\ap\scenario\mine\RoomBookingService.class
 my\edu\taylors\ap\scenario\grooming\GroomingExceptions$UnknownBreedException.class
 my\edu\taylors\ap\scenario\rooms\RoomTools.class
 my\edu\taylors\ap\scenario\grooming\GroomingExceptions$UnknownServiceException.class

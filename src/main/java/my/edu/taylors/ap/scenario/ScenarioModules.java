@@ -6,9 +6,8 @@ import my.edu.taylors.ap.data.DataAccessException;
 import my.edu.taylors.ap.scenario.common.ScenarioModule;
 import my.edu.taylors.ap.scenario.grooming.GroomingModule;
 import my.edu.taylors.ap.scenario.kopitiam.KopitiamModule;
-//import my.edu.taylors.ap.scenario.mine.MyScenarioModule;
+import my.edu.taylors.ap.scenario.mine.MyScenarioModule;
 import my.edu.taylors.ap.scenario.makerspace.MakerspaceModule;
-import my.edu.taylors.ap.scenario.rooms.RoomsModule;
 import my.edu.taylors.ap.scenario.textbooks.TextbooksModule;
 import my.edu.taylors.ap.trace.TraceLogger;
 
@@ -28,7 +27,7 @@ public final class ScenarioModules {
         return switch (profile.scenario()) {
             case KOPITIAM -> new KopitiamModule(profile, data, runtimeDir, model, trace, clock);
             case MAKERSPACE -> new MakerspaceModule(profile, data, runtimeDir, model, trace, clock);
-            case ROOMS -> new RoomsModule(profile, data, runtimeDir, model, trace, clock);
+            case ROOMS -> new MyScenarioModule(profile, data, runtimeDir, model, trace, clock);
             case GROOMING -> new GroomingModule(profile, data, runtimeDir, model, trace, clock);
             case TEXTBOOKS -> new TextbooksModule(profile, data, runtimeDir, model, trace, clock);
         };

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: my.edu.taylors.ap.scenario.OtherScenarioServicesTest
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.058 s -- in my.edu.taylors.ap.scenario.OtherScenarioServicesTest

@@ -17,7 +17,7 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
 /**
- * TODO [A6] Persist each user's conversation to {@code runtime/memory/<userId>.json} so that it
+ * TODO [A6]{Completed} Persist each user's conversation to {@code runtime/memory/<userId>.json} so that it
  * survives a restart.
  * <p>
  * CURRENT BEHAVIOUR: messages are kept in a HashMap and lost when the app closes.
@@ -27,7 +27,7 @@ import java.util.concurrent.ConcurrentHashMap;
  * Think about: unsafe characters in user ids (path traversal), half-written files if the app
  * crashes, and what to do with a corrupted file. Your design report must justify your choices.
 
- * TODO [A6] COMPLETED
+ * TODO [A6] {Completed}
  * Persists each user's conversation in its own JSON file: {@code runtime/memory/<userId>.json}.
  * <p>
  * LangChain4j calls {@link #updateMessages} after every exchange with the FULL current window
@@ -37,7 +37,7 @@ import java.util.concurrent.ConcurrentHashMap;
 public class FileChatMemoryStore implements ChatMemoryStore {
 
     private final Path dir;
-    // private final Map<String, List<ChatMessage>> temporary = new ConcurrentHashMap<>();   // TODO [A6] remove
+    // private final Map<String, List<ChatMessage>> temporary = new ConcurrentHashMap<>();   // TODO [A6]{Completed} remove
 
     public FileChatMemoryStore(Path dir) {
         this.dir = dir;
@@ -50,7 +50,7 @@ public class FileChatMemoryStore implements ChatMemoryStore {
 
     @Override
     public List<ChatMessage> getMessages(Object memoryId) {
-        // TODO [A6] read runtime/memory/<id>.json if it exists
+        // TODO [A6]{Completed} read runtime/memory/<id>.json if it exists
         // return new ArrayList<>(temporary.getOrDefault(String.valueOf(memoryId), List.of()));
 
         Path file = fileFor(memoryId);
@@ -71,7 +71,7 @@ public class FileChatMemoryStore implements ChatMemoryStore {
 
     @Override
     public void updateMessages(Object memoryId, List<ChatMessage> messages) {
-        // TODO [A6] write the whole list to runtime/memory/<id>.json
+        // TODO [A6]{Completed} write the whole list to runtime/memory/<id>.json
         // temporary.put(String.valueOf(memoryId), new ArrayList<>(messages));
 
         Path file = fileFor(memoryId);
@@ -86,7 +86,7 @@ public class FileChatMemoryStore implements ChatMemoryStore {
 
     @Override
     public void deleteMessages(Object memoryId) {
-        // TODO [A6] delete the file
+        // TODO [A6] {Completed}delete the file
         // temporary.remove(String.valueOf(memoryId));
 
         try {
@@ -96,7 +96,7 @@ public class FileChatMemoryStore implements ChatMemoryStore {
         }
     }
 
-    /* TODO [A6] ADDED fileFor method */
+    /* TODO [A6] {Completed} ADDED fileFor method
     /** Maps a memory id to a safe file name (prevents path traversal such as "../../x"). */
     Path fileFor(Object memoryId) {
         String safe = String.valueOf(memoryId).replaceAll("[^A-Za-z0-9_-]", "_");
