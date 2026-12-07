@@ -102,8 +102,8 @@ public class KnowledgeBase {
         return EmbeddingStoreContentRetriever.builder()
                 .embeddingStore(store)
                 .embeddingModel(embeddingModel)
-                .maxResults(3)        // TODO [B2] tune and justify maxResults / minScore
-                .minScore(0.5)
+                .maxResults(MAX_RESULTS)
+                .minScore(MIN_SCORE)
                 .build();
     }
 
