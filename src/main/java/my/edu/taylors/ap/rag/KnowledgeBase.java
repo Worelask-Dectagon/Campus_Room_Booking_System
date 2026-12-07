@@ -11,7 +11,9 @@ import dev.langchain4j.rag.content.retriever.ContentRetriever;
 import dev.langchain4j.rag.content.retriever.EmbeddingStoreContentRetriever;
 import dev.langchain4j.store.embedding.EmbeddingStoreIngestor;
 import dev.langchain4j.store.embedding.inmemory.InMemoryEmbeddingStore;
-
+import dev.langchain4j.data.embedding.Embedding;
+import dev.langchain4j.store.embedding.EmbeddingMatch;
+import dev.langchain4j.store.embedding.EmbeddingSearchRequest;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.charset.StandardCharsets;
@@ -51,8 +53,8 @@ public class KnowledgeBase {
     /** Chunking parameters: justify your choice in the design report (Part A, A4). */
     public static final int CHUNK_CHARS = 600;
     public static final int OVERLAP_CHARS = 80;
-    public static final int MAX_RESULTS = 3;
-    public static final double MIN_SCORE = 0.55;
+    public static final int MAX_RESULTS = 2;
+    public static final double MIN_SCORE = 0.65;
     private final EmbeddingModel embeddingModel;
     private final InMemoryEmbeddingStore<TextSegment> store;
 
@@ -106,7 +108,14 @@ public class KnowledgeBase {
                 .minScore(MIN_SCORE)
                 .build();
     }
-
+    /** Raw top-N matches with scores and NO minScore filter; used to tune the thresholds. */
+    public List<EmbeddingMatch<TextSegment>> search(String query, int max) {
+        Embedding q = embeddingModel.embed(query).content();
+        return store.search(EmbeddingSearchRequest.builder()
+                .queryEmbedding(q)
+                .maxResults(max)
+                .build()).matches();
+    }
     public boolean wasRebuilt() {
         return rebuilt;
     }
