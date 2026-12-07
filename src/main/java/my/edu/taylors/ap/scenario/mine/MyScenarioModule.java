@@ -124,7 +124,10 @@ public class MyScenarioModule implements ScenarioModule {
     @Override
     public List<Path> dataFiles() {
         // TODO [B6] list your runtime files first, then the read-only data files
-        return List.of(dataDir);
+        return List.of(
+                runtimeDir.resolve("bookings.json"), // retrives path to live booking data
+                dataDir.resolve("rooms.json") // retrieves path to live room data
+        );
     }
 
     @Override

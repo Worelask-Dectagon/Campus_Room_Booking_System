@@ -1,5 +1,5 @@
 
-package my.edu.taylors.ap.scenario.mine;
+package my.edu.taylors.ap.guardrail;
 
 import dev.langchain4j.data.message.AiMessage;
 import dev.langchain4j.guardrail.OutputGuardrail;

@@ -1,8 +1,10 @@
 
-package my.edu.taylors.ap.scenario.mine;
+package my.edu.taylors;
+import my.edu.taylors.ap.guardrail.MyOutputGuardrail;
 
 import dev.langchain4j.data.message.AiMessage;
 import org.junit.jupiter.api.Test;
+
 
 import static org.junit.jupiter.api.Assertions.*;
 
