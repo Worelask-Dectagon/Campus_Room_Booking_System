@@ -1,3 +1,4 @@
+// AI-ASSISTED: Codex, 2026-12-09
 package my.edu.taylors.ap.scenario.mine;
 
 import dev.langchain4j.guardrail.InputGuardrail;
@@ -21,6 +22,8 @@ import dev.langchain4j.service.AiServices;
 import dev.langchain4j.service.UserMessage;
 import dev.langchain4j.service.V;
 import my.edu.taylors.ap.scenario.rooms.BookingRequest;
+import my.edu.taylors.ap.scenario.rooms.PhantomBookingGuardrail;
+import my.edu.taylors.ap.scenario.rooms.RoomPrivacyGuardrail;
 import my.edu.taylors.ap.scenario.common.DateTimes;
 import java.time.LocalDate;
 import java.time.LocalTime;
@@ -63,6 +66,7 @@ public class MyScenarioModule implements ScenarioModule {
     private final RoomBookingTools roomBookingTools;
     // Stores the service used to validate structured requests
     private final RoomBookingService service;
+    private final JsonStore<Booking> bookings;
 
     // Stores the AI Service used to extract booking requests
     private final BookingExtractor extractor;
@@ -86,7 +90,7 @@ public class MyScenarioModule implements ScenarioModule {
         );
 
 // Load booking data into a separate runtime file
-        JsonStore<Booking> bookings = JsonStore.seeded(
+        this.bookings = JsonStore.seeded(
                 dataDir.resolve("bookings.json"),
                 runtimeDir.resolve("bookings.json"),
                 Booking.class
@@ -137,8 +141,11 @@ public class MyScenarioModule implements ScenarioModule {
 
     @Override
     public List<OutputGuardrail> outputGuardrails() {
-        // TODO [B4] replace with your guardrail for the fifth house rule
-        return List.of(new MyOutputGuardrail(trace));
+        // Validate R5 booking confirmations and block T6 cross-user booking identifiers.
+        return List.of(
+                new PhantomBookingGuardrail(bookings, trace),
+                new RoomPrivacyGuardrail(bookings, trace)
+        );
     }
 
     @Override

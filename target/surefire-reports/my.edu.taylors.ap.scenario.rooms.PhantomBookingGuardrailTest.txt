@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: my.edu.taylors.ap.scenario.rooms.PhantomBookingGuardrailTest
 -------------------------------------------------------------------------------
-Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.069 s -- in my.edu.taylors.ap.scenario.rooms.PhantomBookingGuardrailTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.140 s -- in my.edu.taylors.ap.scenario.rooms.PhantomBookingGuardrailTest

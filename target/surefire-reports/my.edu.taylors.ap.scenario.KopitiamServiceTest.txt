@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: my.edu.taylors.ap.scenario.KopitiamServiceTest
 -------------------------------------------------------------------------------
-Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in my.edu.taylors.ap.scenario.KopitiamServiceTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 s -- in my.edu.taylors.ap.scenario.KopitiamServiceTest

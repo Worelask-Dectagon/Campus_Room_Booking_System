@@ -1,5 +1,7 @@
-
+// AI-ASSISTED: Codex, 2026-12-09
 package my.edu.taylors.ap.scenario.mine;
+
+import dev.langchain4j.agent.tool.ToolMemoryId;
 import my.edu.taylors.ap.scenario.common.RuleViolationException;
 import dev.langchain4j.agent.tool.Tool;
 import dev.langchain4j.agent.tool.P;
@@ -81,14 +83,14 @@ public class RoomBookingTools {
 
     // Tool 3: Create a room booking
     // Create a campus room booking
-    @Tool("Create a campus room booking.")
+    @Tool("Create a campus room booking for the current user.")
     public String createBooking(
             @P("Room code") String roomCode,
             @P("Booking date yyyy-MM-dd") String date,
             @P("Start time HH:mm") String start,
             @P("End time HH:mm") String end,
             @P("Group size") int groupSize,
-            @P("Student ID") String userId)
+            @ToolMemoryId String userId)
             throws DataAccessException, RuleViolationException {
 
         try {
@@ -139,10 +141,10 @@ public class RoomBookingTools {
                 + "\nProjector: " + room.projector();
     }
     // Tool 5: Get bookings
-    // Retrieve bookings associated with a student ID
-    @Tool("List existing bookings for the specified student ID.")
+    // Retrieve bookings for the current user only
+    @Tool("List bookings for the current user only.")
     public String myBookings(
-            @P("Student ID") String userId)
+            @ToolMemoryId String userId)
             throws DataAccessException {
 
         StringBuilder result = new StringBuilder();

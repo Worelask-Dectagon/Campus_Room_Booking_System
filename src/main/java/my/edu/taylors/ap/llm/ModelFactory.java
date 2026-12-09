@@ -1,3 +1,4 @@
+// AI-ASSISTED: Codex, 2026-12-09
 package my.edu.taylors.ap.llm;
 
 import dev.langchain4j.model.anthropic.AnthropicChatModel;
@@ -25,7 +26,6 @@ public final class ModelFactory {
                     .modelName(cfg.modelName())
                     .temperature(cfg.temperature())
                     .timeout(cfg.timeout())
-                    .think(false)               // reasoning models (qwen3): faster, cleaner tool calls
                     .listeners(listeners)
                     .build();
             case LMSTUDIO -> OpenAiChatModel.builder()   // LM Studio speaks the OpenAI protocol
