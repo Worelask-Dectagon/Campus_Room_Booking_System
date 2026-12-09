@@ -62,6 +62,7 @@ my\edu\taylors\ap\scenario\mine\MyScenarioModule.class
 my\edu\taylors\ap\scenario\textbooks\TextbookExceptions$UnknownListingException.class
 my\edu\taylors\ap\scenario\makerspace\MakerspaceExceptions$SafetyQuizRequiredException.class
 my\edu\taylors\ap\scenario\textbooks\TextbookService.class
+my\edu\taylors\ap\guardrail\MyOutputGuardrail.class
 my\edu\taylors\ap\scenario\makerspace\Loan.class
 my\edu\taylors\ap\scenario\grooming\NoVetAdviceGuardrail.class
 my\edu\taylors\ap\App.class
@@ -88,6 +89,7 @@ my\edu\taylors\ap\scenario\textbooks\TextbookExceptions$OverpricedListingExcepti
 my\edu\taylors\ap\llm\ModelFactory$1.class
 my\edu\taylors\ap\llm\ScenarioAssistant.class
 my\edu\taylors\ap\scenario\rooms\RoomExceptions$UnknownRoomException.class
+my\edu\taylors\ap\scenario\mine\MyScenarioModule$BookingExtractor.class
 my\edu\taylors\ap\rag\KnowledgeBase.class
 my\edu\taylors\ap\scenario\kopitiam\KopitiamExceptions$InvalidQuantityException.class
 my\edu\taylors\ap\config\GroupProfile.class
@@ -110,6 +112,7 @@ my\edu\taylors\ap\scenario\rooms\RoomExceptions$InvalidSlotException.class
 my\edu\taylors\ap\scenario\grooming\GroomingService.class
 my\edu\taylors\ap\scenario\grooming\Estimate.class
 my\edu\taylors\ap\scenario\makerspace\MakerspaceModule.class
+my\edu\taylors\ap\scenario\rooms\RoomPrivacyGuardrail.class
 my\edu\taylors\ap\scenario\common\StructuredResult.class
 my\edu\taylors\ap\config\HouseRules.class
 my\edu\taylors\ap\scenario\kopitiam\KopitiamTools.class

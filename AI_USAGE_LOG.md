@@ -78,3 +78,4 @@ completion). Undeclared use is academic misconduct; declared use is assessed in 
   05/12/26    Edric Sebastian Agustandra   Codex       Asked for help     Used guidance to add    RoomPrivacyGuardrail.java, RoomsModule.java
 
 
+  09/12/26    Edric Sebastian Agustandra   Codex       Asked for help adding R5 tests and B4 red-team file   Used test cases, ID-boundary and red-team-file guidance   PhantomBookingGuardrail.java, PhantomBookingGuardrailTest.java, docs/B4-Red-Team.md

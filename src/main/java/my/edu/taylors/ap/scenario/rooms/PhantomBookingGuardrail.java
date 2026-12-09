@@ -1,3 +1,4 @@
+// AI-ASSISTED: Codex, 2026-12-09
 package my.edu.taylors.ap.scenario.rooms;
 
 import dev.langchain4j.data.message.AiMessage;
@@ -19,7 +20,7 @@ public class PhantomBookingGuardrail implements OutputGuardrail {
 
     static final Pattern CLAIM = Pattern.compile("\\b(confirmed|is booked|have booked|i've booked|reserved|booking is done)\\b",
             Pattern.CASE_INSENSITIVE);
-    static final Pattern ID = Pattern.compile("BK-\\d{4}");
+    static final Pattern ID = Pattern.compile("\\bBK-\\d{4}\\b");
 
     private final JsonStore<Booking> bookings;
     private final TraceLogger trace;
