@@ -1,3 +1,12 @@
+/**
+
+Tracefile has been corrupted due to  two instances of ollama running and using the same runtime trace directory.
+When one instance was closed, it recorded a session-stop event using its outdated trace sequence and previous hash information.
+This resulted in an inconsistency and resulted in the trace to be corrupted and incorrect. It is kept here as a reference as
+per instructions to not DELETE trace
+
+
+
 {"seq":1,"ts":"2026-12-13T06:22:56.814064800Z","wm":"ITS66704-G03-6V25","type":"session","data":{"event":"start","scenario":"ROOMS","provider":"OLLAMA","model":"qwen3:4b","java":"25.0.2","os":"Windows 11","user":"Abishek","ruleClock":"system"},"prev":"0000000000000000000000000000000000000000000000000000000000000000","hash":"416e8d46961c68fefd2ec1987b8bb10c717c2c67472df1e4bf617cbf7947e355"}
 {"seq":2,"ts":"2026-12-13T06:23:08.263708500Z","wm":"ITS66704-G03-6V25","type":"rag","data":{"rebuilt":true},"prev":"416e8d46961c68fefd2ec1987b8bb10c717c2c67472df1e4bf617cbf7947e355","hash":"0f7fc076092970aa2c023844673471e17d4e92deca070d8a257fa42b3f4cd643"}
 {"seq":3,"ts":"2026-12-13T06:23:42.362558200Z","wm":"ITS66704-G03-6V25","type":"session","data":{"event":"stop"},"prev":"0f7fc076092970aa2c023844673471e17d4e92deca070d8a257fa42b3f4cd643","hash":"b0dd8a8afd5dfd9ef4ffbdc992cb22ad03377d9e75e4b0cc2e829f942a8191f5"}
@@ -42,3 +51,4 @@
 {"seq":41,"ts":"2026-12-13T09:14:47.161874900Z","wm":"ITS66704-G03-6V25","type":"error","data":{"where":"model","error":"dev.langchain4j.exception.TimeoutException: request timed out"},"prev":"9aa7b9674244a78c88a276c939dd956cb0246647383c6efd7a9c9ffff85425d8","hash":"1e2a4ec8fef9e869fa62ba6b3472445523e6e2345a326051f469b4fe28bd420b"}
 {"seq":42,"ts":"2026-12-13T09:14:47.250834300Z","wm":"ITS66704-G03-6V25","type":"error","data":{"where":"ui","error":"dev.langchain4j.exception.TimeoutException: request timed out"},"prev":"1e2a4ec8fef9e869fa62ba6b3472445523e6e2345a326051f469b4fe28bd420b","hash":"b0272f394c993ccf02ecb9098d2bbbf6c8d03d74a5cdb4a136e8337f6a9a1714"}
 {"seq":43,"ts":"2026-12-13T09:15:00.458438800Z","wm":"ITS66704-G03-6V25","type":"session","data":{"event":"stop"},"prev":"b0272f394c993ccf02ecb9098d2bbbf6c8d03d74a5cdb4a136e8337f6a9a1714","hash":"2edbd6ece12c88b37dd2e8c03cb04175b9d2768e6e8ff554700be10f92337755"}
+**/
