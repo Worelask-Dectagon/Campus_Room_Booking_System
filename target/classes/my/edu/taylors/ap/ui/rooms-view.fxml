@@ -1,0 +1,89 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12"
+      prefWidth="760"
+      prefHeight="650"
+      xmlns="http://javafx.com/javafx/21.0.5"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="my.edu.taylors.ap.ui.RoomsViewController">
+
+    <padding>
+        <Insets top="16" right="16" bottom="16" left="16"/>
+    </padding>
+
+    <children>
+
+        <Label fx:id="roomsTitleLabel"
+               text="Available Rooms"/>
+
+        <!-- Room filters -->
+        <HBox alignment="CENTER_LEFT" spacing="10">
+
+            <children>
+
+                <ComboBox fx:id="roomTypeFilter"
+                          prefWidth="150"
+                          promptText="All room types"/>
+
+                <TextField fx:id="minCapacityField"
+                           prefWidth="150"
+                           promptText="Minimum capacity"/>
+
+                <CheckBox fx:id="projectorOnlyCheckBox"
+                          text="Projector required"/>
+
+                <Button text="Clear Filters"
+                        onAction="#handleClearFilters"/>
+
+                <Button text="Refresh"
+                        onAction="#handleRefreshRooms"/>
+
+            </children>
+        </HBox>
+
+        <!-- Room information -->
+        <TableView fx:id="roomTableView"
+                   VBox.vgrow="ALWAYS">
+
+            <columns>
+
+                <TableColumn fx:id="roomCodeColumn"
+                             text="Room Code"
+                             prefWidth="150"/>
+
+                <TableColumn fx:id="roomTypeColumn"
+                             text="Room Type"
+                             prefWidth="160"/>
+
+                <TableColumn fx:id="capacityColumn"
+                             text="Capacity"
+                             prefWidth="120"/>
+
+                <TableColumn fx:id="projectorColumn"
+                             text="Projector"
+                             prefWidth="130"/>
+
+            </columns>
+        </TableView>
+
+        <HBox alignment="CENTER_LEFT" spacing="12">
+
+            <children>
+
+                <Label fx:id="roomCountLabel"
+                       text="Rooms"/>
+
+                <Label fx:id="roomDetailsLabel"
+                       text="Select a room to view its details"
+                       wrapText="true"/>
+
+            </children>
+        </HBox>
+
+    </children>
+</VBox>

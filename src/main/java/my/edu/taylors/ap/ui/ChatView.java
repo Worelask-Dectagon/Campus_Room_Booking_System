@@ -1,5 +1,5 @@
 package my.edu.taylors.ap.ui;
-
+import javafx.fxml.FXMLLoader;
 import javafx.geometry.Insets;
 import javafx.geometry.Orientation;
 import javafx.geometry.Pos;
@@ -145,6 +145,52 @@ public class ChatView {
         // watermark sits ABOVE the whole UI
         return new StackPane(root, Watermark.overlay(profile));
     }
+
+
+    /**
+     * Builds the interface using the FXML layout.
+     * The original build() method remains unchanged.
+     */
+    public Parent buildFromFxml() {
+
+        try {
+
+            // Load the main FXML layout.
+            FXMLLoader loader = new FXMLLoader(
+                    ChatView.class.getResource(
+                            "/my/edu/taylors/ap/ui/chat-view.fxml"
+                    )
+            );
+
+            Parent root = loader.load();
+
+            // Obtain the controller connected to the FXML.
+            ChatViewController fxmlController =
+                    loader.getController();
+
+            // Connect the existing application components.
+            fxmlController.configure(
+                    model,
+                    controller,
+                    profile,
+                    structuredLabel,
+                    dataFiles
+            );
+
+            // Preserve the original assessment watermark.
+            return new StackPane(
+                    root,
+                    Watermark.overlay(profile)
+            );
+
+        } catch (IOException e) {
+
+            throw new IllegalStateException(
+                    "Unable to load the FXML interface.", e
+            );
+        }
+    }
+
 
     /** Human-in-the-loop: nothing structured is committed without an explicit OK. */
     private boolean confirm(String summary) {

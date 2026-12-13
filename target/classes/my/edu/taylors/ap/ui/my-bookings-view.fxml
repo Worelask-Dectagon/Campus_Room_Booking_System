@@ -1,0 +1,87 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12"
+      prefWidth="760"
+      prefHeight="650"
+      xmlns="http://javafx.com/javafx/21.0.5"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="my.edu.taylors.ap.ui.MyBookingsViewController">
+
+    <padding>
+        <Insets top="16" right="16" bottom="16" left="16"/>
+    </padding>
+
+    <children>
+
+        <HBox alignment="CENTER_LEFT" spacing="10">
+
+            <children>
+
+                <Label fx:id="myBookingsTitleLabel"
+                       text="My Bookings"/>
+
+                <TextField fx:id="bookingSearchField"
+                           promptText="Search my bookings"
+                           HBox.hgrow="ALWAYS"/>
+
+                <Button text="Refresh"
+                        onAction="#handleRefreshBookings"/>
+
+            </children>
+        </HBox>
+
+        <TableView fx:id="bookingsTableView"
+                   VBox.vgrow="ALWAYS">
+
+            <columns>
+
+                <TableColumn fx:id="bookingIdColumn"
+                             text="Booking ID"
+                             prefWidth="130"/>
+
+                <TableColumn fx:id="bookingRoomColumn"
+                             text="Room"
+                             prefWidth="100"/>
+
+                <TableColumn fx:id="bookingDateColumn"
+                             text="Date"
+                             prefWidth="120"/>
+
+                <TableColumn fx:id="bookingStartColumn"
+                             text="Start"
+                             prefWidth="90"/>
+
+                <TableColumn fx:id="bookingEndColumn"
+                             text="End"
+                             prefWidth="90"/>
+
+                <TableColumn fx:id="bookingGroupSizeColumn"
+                             text="Group Size"
+                             prefWidth="110"/>
+
+            </columns>
+        </TableView>
+
+        <HBox alignment="CENTER_LEFT" spacing="12">
+
+            <children>
+
+                <Label fx:id="bookingCountLabel"
+                       text="Bookings"/>
+
+                <Label fx:id="emptyStateLabel"
+                       text="No bookings found for this user."
+                       visible="false"
+                       managed="false"/>
+
+            </children>
+        </HBox>
+
+    </children>
+</VBox>
+

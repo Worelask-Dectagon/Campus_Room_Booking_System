@@ -80,6 +80,15 @@
             <version>${javafx.version}</version>
         </dependency>
 
+
+        <!-- JavaFX FXML support -->
+        <dependency>
+            <groupId>org.openjfx</groupId>
+            <artifactId>javafx-fxml</artifactId>
+            <version>${javafx.version}</version>
+        </dependency>
+
+
         <!-- Logging: keeps LangChain4j quiet but lets you switch on request logs -->
         <dependency>
             <groupId>org.slf4j</groupId>

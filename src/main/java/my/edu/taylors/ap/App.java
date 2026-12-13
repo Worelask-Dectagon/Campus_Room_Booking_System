@@ -38,7 +38,7 @@ public class App extends Application {
                 + runtime.config().modelName() + ". Trace file: " + runtime.trace().currentFile());
 
         stage.setTitle("AP ASSIGNMENT - " + runtime.profile().scenario().title() + " - " + runtime.profile().groupCode());
-        stage.setScene(new Scene(view.build(), 1366, 768));
+        stage.setScene(new Scene(view.buildFromFxml(), 1366, 768));
         stage.setMaximized(true);
         stage.show();
     }

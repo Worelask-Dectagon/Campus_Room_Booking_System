@@ -18,9 +18,11 @@ my\edu\taylors\ap\scenario\kopitiam\MenuItem.class
 my\edu\taylors\ap\scenario\kopitiam\KopitiamExceptions$UnknownMenuItemException.class
 my\edu\taylors\ap\trace\TraceVerifier$ParsedLine.class
 my\edu\taylors\ap\scenario\textbooks\ContactPrivacyGuardrail.class
+my\edu\taylors\ap\ui\ChatViewController$2.class
 my\edu\taylors\ap\llm\ModelFactory.class
 my\edu\taylors\ap\ui\ConversationModel$Role.class
 my\edu\taylors\ap\scenario\kopitiam\KopitiamExceptions.class
+my\edu\taylors\ap\ui\ChatViewController$EntryCell.class
 my\edu\taylors\ap\config\GroupSeeder.class
 my\edu\taylors\ap\scenario\kopitiam\KopitiamRules.class
 my\edu\taylors\ap\scenario\mine\RoomBookingRules.class
@@ -48,10 +50,12 @@ my\edu\taylors\ap\ui\ChatView$EntryCell.class
 my\edu\taylors\ap\scenario\grooming\GroomingRules.class
 my\edu\taylors\ap\scenario\rooms\Room.class
 my\edu\taylors\ap\scenario\rooms\RoomsModule.class
+my\edu\taylors\ap\ui\ChatViewController.class
 my\edu\taylors\ap\scenario\grooming\AppointmentRequest.class
 my\edu\taylors\ap\scenario\makerspace\MakerspaceTools.class
 my\edu\taylors\ap\mcp\McpSupport.class
 my\edu\taylors\ap\llm\AssistantFactory.class
+my\edu\taylors\ap\ui\RoomsViewController.class
 my\edu\taylors\ap\scenario\kopitiam\Quote$Line.class
 my\edu\taylors\ap\scenario\textbooks\TextbookExceptions.class
 my\edu\taylors\ap\scenario\grooming\GroomService.class
@@ -77,8 +81,10 @@ my\edu\taylors\ap\scenario\mine\package-info.class
 my\edu\taylors\ap\scenario\textbooks\TextbooksModule.class
 my\edu\taylors\ap\scenario\kopitiam\KopitiamTools$PlacedOrder.class
 my\edu\taylors\ap\scenario\mine\RoomBookingService.class
+my\edu\taylors\ap\ui\MyBookingsViewController$1.class
 my\edu\taylors\ap\scenario\grooming\GroomingExceptions$UnknownBreedException.class
 my\edu\taylors\ap\scenario\rooms\RoomTools.class
+my\edu\taylors\ap\ui\MyBookingsViewController.class
 my\edu\taylors\ap\scenario\grooming\GroomingExceptions$UnknownServiceException.class
 my\edu\taylors\ap\scenario\grooming\GroomingExceptions$UnknownPetException.class
 my\edu\taylors\ap\scenario\grooming\GroomingModule.class
@@ -86,9 +92,11 @@ my\edu\taylors\ap\scenario\grooming\Appointment.class
 my\edu\taylors\ap\scenario\textbooks\ListingRequest.class
 my\edu\taylors\ap\memory\FileChatMemoryStore.class
 my\edu\taylors\ap\scenario\textbooks\TextbookExceptions$OverpricedListingException.class
+my\edu\taylors\ap\ui\ChatViewController$1.class
 my\edu\taylors\ap\llm\ModelFactory$1.class
 my\edu\taylors\ap\llm\ScenarioAssistant.class
 my\edu\taylors\ap\scenario\rooms\RoomExceptions$UnknownRoomException.class
+my\edu\taylors\ap\ui\RoomsViewController$1.class
 my\edu\taylors\ap\scenario\mine\MyScenarioModule$BookingExtractor.class
 my\edu\taylors\ap\rag\KnowledgeBase.class
 my\edu\taylors\ap\scenario\kopitiam\KopitiamExceptions$InvalidQuantityException.class
@@ -130,6 +138,7 @@ my\edu\taylors\ap\scenario\grooming\Breed.class
 my\edu\taylors\ap\scenario\kopitiam\OrderRequest$OrderLine.class
 my\edu\taylors\ap\ui\ChatView.class
 my\edu\taylors\ap\scenario\ScenarioModules.class
+my\edu\taylors\ap\ui\ChatViewController$3.class
 my\edu\taylors\ap\guardrail\ScopeInputGuardrail.class
 my\edu\taylors\ap\scenario\textbooks\TextbookExceptions$InvalidPriceException.class
 my\edu\taylors\ap\config\HouseRules$1.class
