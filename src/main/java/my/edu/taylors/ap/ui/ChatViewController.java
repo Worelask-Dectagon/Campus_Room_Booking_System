@@ -1,4 +1,3 @@
-
 package my.edu.taylors.ap.ui;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
