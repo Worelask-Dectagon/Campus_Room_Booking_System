@@ -1,15 +1,15 @@
 package my.edu.taylors.ap.mcp;
 
-import dev.langchain4j.mcp.McpToolProvider;
-import dev.langchain4j.mcp.client.DefaultMcpClient;
-import dev.langchain4j.mcp.client.McpClient;
-import dev.langchain4j.mcp.client.transport.stdio.StdioMcpTransport;
-
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.Duration;
 import java.util.List;
+
+import dev.langchain4j.mcp.McpToolProvider;
+import dev.langchain4j.mcp.client.DefaultMcpClient;
+import dev.langchain4j.mcp.client.McpClient;
+import dev.langchain4j.mcp.client.transport.stdio.StdioMcpTransport;
 
 /**
  * OPTIONAL BONUS - Model Context Protocol (MCP) client.
@@ -21,7 +21,8 @@ import java.util.List;
  */
 public final class McpSupport implements AutoCloseable {
 
-    public static final List<String> ALLOWED_TOOLS = List.of("write_file", "read_text_file", "list_directory");
+    public static final List<String> ALLOWED_TOOLS = List.of("write_file");
+    //the model can only write, not read or list other students' receipts 
 
     private final McpClient client;
     private final McpToolProvider toolProvider;
