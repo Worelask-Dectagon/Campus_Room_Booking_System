@@ -1,35 +1,37 @@
 // AI-ASSISTED: Codex, 2026-12-09
 package my.edu.taylors.ap.scenario.mine;
 
-import java.nio.file.Path;
-import java.time.Clock;
-import java.time.LocalDate;
-import java.time.LocalTime;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Map;
-
 import dev.langchain4j.guardrail.InputGuardrail;
 import dev.langchain4j.guardrail.OutputGuardrail;
 import dev.langchain4j.model.chat.ChatModel;
-import dev.langchain4j.service.AiServices;
-import dev.langchain4j.service.UserMessage;
-import dev.langchain4j.service.V;
 import my.edu.taylors.ap.config.GroupProfile;
 import my.edu.taylors.ap.config.Scenario;
 import my.edu.taylors.ap.data.DataAccessException;
-import my.edu.taylors.ap.data.JsonStore; //import allows application to use json storage function
 import my.edu.taylors.ap.guardrail.ScopeInputGuardrail;
-import my.edu.taylors.ap.scenario.common.DateTimes;
 import my.edu.taylors.ap.scenario.common.RuleViolationException;
 import my.edu.taylors.ap.scenario.common.ScenarioModule;
 import my.edu.taylors.ap.scenario.common.StructuredResult;
 import my.edu.taylors.ap.scenario.rooms.Booking;
+import my.edu.taylors.ap.trace.TraceLogger;
+import my.edu.taylors.ap.data.DataAccessException;
+import my.edu.taylors.ap.data.JsonStore;
+import my.edu.taylors.ap.scenario.rooms.Room;
+import my.edu.taylors.ap.scenario.rooms.Booking;
+import my.edu.taylors.ap.data.JsonStore; //import allows application to use json storage function
+import dev.langchain4j.service.AiServices;
+import dev.langchain4j.service.UserMessage;
+import dev.langchain4j.service.V;
 import my.edu.taylors.ap.scenario.rooms.BookingRequest;
 import my.edu.taylors.ap.scenario.rooms.PhantomBookingGuardrail;
-import my.edu.taylors.ap.scenario.rooms.Room;
 import my.edu.taylors.ap.scenario.rooms.RoomPrivacyGuardrail;
-import my.edu.taylors.ap.trace.TraceLogger;
+import my.edu.taylors.ap.scenario.common.DateTimes;
+import java.time.LocalDate;
+import java.time.LocalTime;
+import java.util.Map;
+import java.nio.file.Path;
+import java.time.Clock;
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  * Your scenario's wiring. The application calls these methods; everything scenario-specific
@@ -57,8 +59,6 @@ public class MyScenarioModule implements ScenarioModule {
     private final ExampleTools exampleTools;
     private final Path runtimeDir;
     private final ChatModel model;
-    private final ReceiptTools receiptTools;
-    // for mcp
 
     private final TraceLogger trace;
     private final Clock clock;
@@ -101,7 +101,6 @@ public class MyScenarioModule implements ScenarioModule {
                 new RoomBookingService(rooms, bookings, clock);
 // Connect the booking service to the AI tools
         this.roomBookingTools = new RoomBookingTools(service);
-        this.receiptTools = new ReceiptTools(service, runtimeDir.resolve("exports"));
 
 
 
@@ -128,7 +127,6 @@ public class MyScenarioModule implements ScenarioModule {
         tools.add(exampleTools);
         // TODO [A6] {Completed}add your own tools object(s) here
         tools.add(roomBookingTools);
-        tools.add(receiptTools);
 
 
 
