@@ -26,6 +26,7 @@ public final class ModelFactory {
                     .modelName(cfg.modelName())
                     .temperature(cfg.temperature())
                     .timeout(cfg.timeout())
+                    .maxRetries(0) // implemented due to performance bottleneck
                     .listeners(listeners)
                     .build();
             case LMSTUDIO -> OpenAiChatModel.builder()   // LM Studio speaks the OpenAI protocol

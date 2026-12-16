@@ -1,0 +1,340 @@
+
+
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="rootPane"
+            prefHeight="900.0"
+            prefWidth="1440.0"
+            minHeight="650.0"
+            minWidth="1000.0"
+            xmlns="http://javafx.com/javafx/21.0.5"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="my.edu.taylors.ap.ui.ChatViewController">
+
+    <!-- MAIN APPLICATION BACKGROUND -->
+    <background>
+        <Background>
+            <fills>
+                <BackgroundFill>
+                    <fill>
+                        <Color red="0.953" green="0.961" blue="0.973"/>
+                    </fill>
+                    <radii>
+                        <CornerRadii/>
+                    </radii>
+                    <insets>
+                        <Insets/>
+                    </insets>
+                </BackgroundFill>
+            </fills>
+        </Background>
+    </background>
+
+    <!-- TOP: APPLICATION HEADER -->
+    <top>
+        <HBox fx:id="headerBar"
+              alignment="CENTER_LEFT"
+              spacing="16.0"
+              prefHeight="82.0">
+
+            <padding>
+                <Insets top="14.0" right="22.0"
+                        bottom="14.0" left="22.0"/>
+            </padding>
+
+            <background>
+                <Background>
+                    <fills>
+                        <BackgroundFill>
+                            <fill>
+                                <Color red="0.141" green="0.231" blue="0.353"/>
+                            </fill>
+                            <radii>
+                                <CornerRadii/>
+                            </radii>
+                            <insets>
+                                <Insets/>
+                            </insets>
+                        </BackgroundFill>
+                    </fills>
+                </Background>
+            </background>
+
+            <children>
+
+                <Label fx:id="applicationTitleLabel"
+                       text="Campus Room Booking">
+                    <font>
+                        <Font name="System Bold" size="23.0"/>
+                    </font>
+                    <textFill>
+                        <Color fx:constant="WHITE"/>
+                    </textFill>
+                </Label>
+
+                <Label fx:id="groupCodeLabel"
+                       text="Group">
+                    <font>
+                        <Font size="13.0"/>
+                    </font>
+                    <textFill>
+                        <Color red="0.75" green="0.83" blue="0.92"/>
+                    </textFill>
+                </Label>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Label fx:id="userIdLabel"
+                       text="USER ID">
+                    <font>
+                        <Font name="System Bold" size="11.0"/>
+                    </font>
+                    <textFill>
+                        <Color fx:constant="WHITE"/>
+                    </textFill>
+                </Label>
+
+                <TextField fx:id="userIdField"
+                           prefWidth="145.0"
+                           prefHeight="36.0"
+                           promptText="Enter User ID"/>
+
+                <Button fx:id="houseRulesButton"
+                        mnemonicParsing="false"
+                        text="House Rules"
+                        onAction="#handleHouseRules"
+                        prefHeight="36.0">
+                    <font>
+                        <Font name="System" size="12.0"/>
+                    </font>
+                </Button>
+
+                <Button fx:id="clearMemoryButton"
+                        mnemonicParsing="false"
+                        text="Clear Memory"
+                        onAction="#handleClearMemory"
+                        prefHeight="36.0">
+                    <font>
+                        <Font name="System" size="12.0"/>
+                    </font>
+                </Button>
+
+            </children>
+        </HBox>
+    </top>
+
+    <!-- CENTER: MAIN APPLICATION -->
+    <center>
+        <SplitPane dividerPositions="0.58"
+                   orientation="HORIZONTAL"
+                   prefHeight="800.0">
+
+            <items>
+
+                <!-- LEFT: AI BOOKING ASSISTANT -->
+                <VBox fx:id="chatPanel"
+                      spacing="14.0"
+                      minWidth="380.0"
+                      prefWidth="650.0">
+
+                    <padding>
+                        <Insets top="22.0" right="18.0"
+                                bottom="20.0" left="22.0"/>
+                    </padding>
+
+                    <background>
+                        <Background>
+                            <fills>
+                                <BackgroundFill>
+                                    <fill>
+                                        <Color fx:constant="WHITE"/>
+                                    </fill>
+                                    <radii>
+                                        <CornerRadii/>
+                                    </radii>
+                                    <insets>
+                                        <Insets/>
+                                    </insets>
+                                </BackgroundFill>
+                            </fills>
+                        </Background>
+                    </background>
+
+                    <children>
+
+                        <Label fx:id="chatTitleLabel"
+                               text="AI Booking Assistant">
+                            <font>
+                                <Font name="System Bold" size="20.0"/>
+                            </font>
+                            <textFill>
+                                <Color red="0.141" green="0.231" blue="0.353"/>
+                            </textFill>
+                        </Label>
+
+                        <Label text="Your campus room booking companion">
+                            <font>
+                                <Font size="12.0"/>
+                            </font>
+                            <textFill>
+                                <Color red="0.42" green="0.46" blue="0.52"/>
+                            </textFill>
+                        </Label>
+
+                        <ListView fx:id="chatListView"
+                                  prefHeight="600.0"
+                                  VBox.vgrow="ALWAYS"/>
+
+                        <!-- MESSAGE INPUT AREA -->
+                        <HBox fx:id="inputBar"
+                              alignment="CENTER_LEFT"
+                              spacing="9.0">
+
+                            <padding>
+                                <Insets top="10.0" right="8.0"
+                                        bottom="10.0" left="8.0"/>
+                            </padding>
+
+                            <children>
+
+                                <TextField fx:id="messageInputField"
+                                           prefHeight="40.0"
+                                           promptText="Type your message here..."
+                                           onAction="#handleSend"
+                                           HBox.hgrow="ALWAYS"/>
+
+                                <ProgressIndicator fx:id="loadingIndicator"
+                                                   prefWidth="24.0"
+                                                   prefHeight="24.0"
+                                                   visible="false"
+                                                   managed="false"/>
+
+                                <Button fx:id="cancelButton"
+                                        mnemonicParsing="false"
+                                        text="Cancel"
+                                        visible="false"
+                                        managed="false"
+                                        onAction="#handleCancel"/>
+
+                                <Button fx:id="sendButton"
+                                        mnemonicParsing="false"
+                                        text="Send"
+                                        prefHeight="40.0"
+                                        prefWidth="85.0"
+                                        onAction="#handleSend"/>
+
+                                <Button fx:id="structuredButton"
+                                        mnemonicParsing="false"
+                                        text="Check Booking"
+                                        prefHeight="40.0"
+                                        onAction="#handleStructured"/>
+
+                            </children>
+                        </HBox>
+
+                    </children>
+                </VBox>
+
+                <!-- RIGHT: WORKSPACE -->
+                <TabPane fx:id="workspaceTabPane"
+                         prefWidth="760.0"
+                         minWidth="420.0"
+                         tabClosingPolicy="UNAVAILABLE">
+
+                    <tabs>
+
+                        <!-- ROOMS TAB -->
+                        <Tab text="Rooms">
+                            <content>
+                                <BorderPane fx:id="roomsTabHost"/>
+                            </content>
+                        </Tab>
+
+                        <!-- MY BOOKINGS TAB -->
+                        <Tab text="My Bookings">
+                            <content>
+                                <BorderPane fx:id="myBookingsTabHost"/>
+                            </content>
+                        </Tab>
+
+                        <!-- AGENT TRACE TAB -->
+                        <Tab text="Agent Trace">
+                            <content>
+                                <BorderPane>
+                                    <center>
+                                        <ListView fx:id="traceListView"/>
+                                    </center>
+                                </BorderPane>
+                            </content>
+                        </Tab>
+
+                        <!-- DATA TAB -->
+                        <Tab text="Data">
+                            <content>
+                                <VBox spacing="12.0">
+
+                                    <padding>
+                                        <Insets top="18.0" right="16.0"
+                                                bottom="16.0" left="16.0"/>
+                                    </padding>
+
+                                    <children>
+
+                                        <Label text="Application Data Files">
+                                            <font>
+                                                <Font name="System Bold" size="17.0"/>
+                                            </font>
+                                        </Label>
+
+                                        <Label text="View the JSON files used by the booking system."
+                                               wrapText="true">
+                                            <font>
+                                                <Font size="12.0"/>
+                                            </font>
+                                        </Label>
+
+                                        <HBox alignment="CENTER_LEFT"
+                                              spacing="10.0">
+
+                                            <children>
+
+                                                <ComboBox fx:id="dataFilesComboBox"
+                                                          prefWidth="360.0"
+                                                          prefHeight="36.0"
+                                                          promptText="Select a data file"
+                                                          onAction="#handleDataFileChanged"
+                                                          HBox.hgrow="ALWAYS"/>
+
+                                                <Button fx:id="refreshDataButton"
+                                                        mnemonicParsing="false"
+                                                        text="Refresh"
+                                                        prefHeight="36.0"
+                                                        onAction="#handleRefreshData"/>
+
+                                            </children>
+                                        </HBox>
+
+                                        <TextArea fx:id="dataFileView"
+                                                  editable="false"
+                                                  wrapText="false"
+                                                  promptText="Select a file to view its contents..."
+                                                  VBox.vgrow="ALWAYS"/>
+
+                                    </children>
+                                </VBox>
+                            </content>
+                        </Tab>
+
+                    </tabs>
+                </TabPane>
+
+            </items>
+        </SplitPane>
+    </center>
+
+</BorderPane>

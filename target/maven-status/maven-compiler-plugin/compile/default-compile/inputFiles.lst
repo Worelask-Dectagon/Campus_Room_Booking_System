@@ -1,89 +1,92 @@
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\AgentRuntime.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\App.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\config\AppConfig.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\config\GroupProfile.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\config\GroupSeeder.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\config\HouseRules.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\config\Scenario.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\data\DataAccessException.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\data\JsonStore.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\guardrail\MyOutputGuardrail.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\guardrail\ScopeInputGuardrail.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\llm\AssistantFactory.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\llm\ModelFactory.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\llm\ScenarioAssistant.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\mcp\McpSupport.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\memory\FileChatMemoryStore.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\rag\KnowledgeBase.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\common\DateTimes.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\common\Money.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\common\RuleViolationException.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\common\ScenarioModule.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\common\StructuredResult.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\Appointment.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\AppointmentRequest.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\Breed.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\Estimate.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\Groomer.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\GroomingExceptions.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\GroomingModule.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\GroomingRules.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\GroomingService.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\GroomingTools.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\GroomService.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\NoVetAdviceGuardrail.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\grooming\Pet.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\kopitiam\AllergenHonestyGuardrail.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\kopitiam\KopitiamExceptions.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\kopitiam\KopitiamModule.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\kopitiam\KopitiamRules.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\kopitiam\KopitiamService.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\kopitiam\KopitiamTools.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\kopitiam\MenuItem.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\kopitiam\OrderRequest.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\kopitiam\Quote.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\makerspace\Equipment.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\makerspace\Loan.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\makerspace\LoanRequest.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\makerspace\MakerspaceExceptions.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\makerspace\MakerspaceModule.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\makerspace\MakerspaceRules.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\makerspace\MakerspaceService.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\makerspace\MakerspaceTools.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\makerspace\Member.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\makerspace\MemberPrivacyGuardrail.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\mine\ExampleTools.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\mine\MyOutputGuardrail.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\mine\MyScenarioModule.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\mine\package-info.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\mine\RoomBookingRules.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\mine\RoomBookingService.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\mine\RoomBookingTools.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\rooms\Booking.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\rooms\BookingRequest.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\rooms\PhantomBookingGuardrail.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\rooms\Room.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\rooms\RoomExceptions.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\rooms\RoomPrivacyGuardrail.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\rooms\RoomRules.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\rooms\RoomService.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\rooms\RoomsModule.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\rooms\RoomTools.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\ScenarioModules.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\textbooks\Book.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\textbooks\ContactPrivacyGuardrail.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\textbooks\Listing.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\textbooks\ListingRequest.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\textbooks\TextbookExceptions.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\textbooks\TextbookRules.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\textbooks\TextbookService.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\textbooks\TextbooksModule.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\scenario\textbooks\TextbookTools.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\trace\Json.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\trace\TraceChatModelListener.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\trace\TraceLogger.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\trace\TraceVerifier.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\ui\ChatController.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\ui\ChatView.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\ui\ConversationModel.java
-C:\Application\Saved_Data\Github\Taylors_University\Advanced_Programming_Group_Work\Campus_Room_Booking_System\src\main\java\my\edu\taylors\ap\ui\Watermark.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/AgentRuntime.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/App.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/config/AppConfig.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/config/GroupProfile.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/config/GroupSeeder.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/config/HouseRules.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/config/Scenario.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/data/DataAccessException.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/data/JsonStore.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/guardrail/MyOutputGuardrail.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/guardrail/ScopeInputGuardrail.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/llm/AssistantFactory.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/llm/ModelFactory.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/llm/ScenarioAssistant.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/mcp/McpSupport.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/memory/FileChatMemoryStore.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/rag/KnowledgeBase.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/ScenarioModules.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/common/DateTimes.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/common/Money.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/common/RuleViolationException.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/common/ScenarioModule.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/common/StructuredResult.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/Appointment.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/AppointmentRequest.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/Breed.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/Estimate.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/GroomService.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/Groomer.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/GroomingExceptions.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/GroomingModule.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/GroomingRules.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/GroomingService.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/GroomingTools.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/NoVetAdviceGuardrail.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/grooming/Pet.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/kopitiam/AllergenHonestyGuardrail.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/kopitiam/KopitiamExceptions.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/kopitiam/KopitiamModule.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/kopitiam/KopitiamRules.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/kopitiam/KopitiamService.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/kopitiam/KopitiamTools.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/kopitiam/MenuItem.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/kopitiam/OrderRequest.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/kopitiam/Quote.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/makerspace/Equipment.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/makerspace/Loan.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/makerspace/LoanRequest.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/makerspace/MakerspaceExceptions.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/makerspace/MakerspaceModule.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/makerspace/MakerspaceRules.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/makerspace/MakerspaceService.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/makerspace/MakerspaceTools.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/makerspace/Member.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/makerspace/MemberPrivacyGuardrail.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/mine/ExampleTools.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/mine/MyOutputGuardrail.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/mine/MyScenarioModule.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/mine/RoomBookingRules.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/mine/RoomBookingService.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/mine/RoomBookingTools.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/mine/package-info.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/rooms/Booking.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/rooms/BookingRequest.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/rooms/PhantomBookingGuardrail.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/rooms/Room.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/rooms/RoomExceptions.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/rooms/RoomPrivacyGuardrail.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/rooms/RoomRules.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/rooms/RoomService.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/rooms/RoomTools.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/rooms/RoomsModule.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/textbooks/Book.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/textbooks/ContactPrivacyGuardrail.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/textbooks/Listing.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/textbooks/ListingRequest.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/textbooks/TextbookExceptions.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/textbooks/TextbookRules.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/textbooks/TextbookService.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/textbooks/TextbookTools.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/scenario/textbooks/TextbooksModule.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/trace/Json.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/trace/TraceChatModelListener.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/trace/TraceLogger.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/trace/TraceVerifier.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/ui/ChatController.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/ui/ChatView.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/ui/ChatViewController.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/ui/ConversationModel.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/ui/MyBookingsViewController.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/ui/RoomsViewController.java
+/Users/gracewong/Downloads/Campus_Room_Booking_System 4/src/main/java/my/edu/taylors/ap/ui/Watermark.java

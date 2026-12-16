@@ -86,7 +86,11 @@ public final class AgentRuntime implements AutoCloseable {
             extra = mcp.toolProvider();
             trace.log("mcp", Map.of("enabled", true, "tools", McpSupport.ALLOWED_TOOLS));
         }
-        ScenarioAssistant assistant = AssistantFactory.build(model, module, retriever, memory, extra, trace, profile, clock);
+        ScenarioAssistant assistant = AssistantFactory.build(
+                model, module, retriever, memory, extra,
+                trace, profile, clock,
+                runtime.resolve("exports").toAbsolutePath().normalize()
+        );
         return new AgentRuntime(config, profile, trace, module, assistant, memory, mcp);
     }
 
