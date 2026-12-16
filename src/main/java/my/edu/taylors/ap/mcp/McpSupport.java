@@ -21,7 +21,8 @@ import java.util.List;
  */
 public final class McpSupport implements AutoCloseable {
 
-    public static final List<String> ALLOWED_TOOLS = List.of("write_file", "read_text_file", "list_directory");
+    public static final List<String> ALLOWED_TOOLS =
+            List.of("write_file");
 
     private final McpClient client;
     private final McpToolProvider toolProvider;

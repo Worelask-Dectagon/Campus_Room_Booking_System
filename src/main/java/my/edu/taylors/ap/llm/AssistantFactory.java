@@ -23,6 +23,7 @@ import java.time.format.DateTimeFormatter;
 import java.util.LinkedHashMap;
 import java.util.Locale;
 import java.util.Map;
+import java.nio.file.Path;
 
 /**
  * Assembles the {@link ScenarioAssistant} from its parts. This is the one place where the
@@ -42,8 +43,10 @@ public final class AssistantFactory {
                                           ToolProvider extraTools,      // may be null (MCP bonus)
                                           TraceLogger trace,
                                           GroupProfile profile,
-                                          Clock clock) {
-        String systemMessage = systemMessage(profile, clock);
+                                          Clock clock,
+                                          Path exportDir) {
+        String systemMessage = systemMessage(profile, clock)
+                .replace("{{exportDir}}", exportDir.toString());
         AiServices<ScenarioAssistant> builder = AiServices.builder(ScenarioAssistant.class)
                 .chatModel(model)
                 .systemMessageProvider(memoryId -> systemMessage)

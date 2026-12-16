@@ -1,0 +1,6 @@
+Booking ID: BK-0001
+Room Code: D5.05
+Date: 2026-11-02
+Start Time: 14:00
+End Time: 16:00
+Group Size: 6
